@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap");
+
+:root {
+  --rosa-bg: #fff0f5;
+  --rosa-claro: #ffe4ec;
+  --rosa: #ffb6c9;
+  --rosa-forte: #ff8fb1;
+  --texto: #9d5c74;
+}
+
+body {
+  background:
+    radial-gradient(circle, #ffd6e4 2px, transparent 2.5px) 0 0 / 28px 28px,
+    var(--rosa-bg);
+  font-family: "Quicksand", sans-serif;
+  color: var(--texto);
+}
+
+.container {
+  max-width: 600px;
+  background: #fffafc;
+  border: 3px double var(--rosa);
+  border-radius: 28px;
+  box-shadow: 0 8px 24px rgba(255, 143, 177, 0.25);
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  text-align: center;
+  color: var(--rosa-forte);
+  text-shadow: 2px 2px 0 var(--rosa-claro);
+  margin-bottom: 1.5rem;
+}
+
+.form-control {
+  border: 2px solid var(--rosa);
+  border-radius: 20px 0 0 20px;
+  background: #fff;
+  color: var(--texto);
+}
+
+.form-control:focus {
+  border-color: var(--rosa-forte);
+  box-shadow: 0 0 0 0.25rem rgba(255, 182, 201, 0.4);
+}
+
+.form-control::placeholder {
+  color: #e8a9bd;
+}
+
+.btn-primary {
+  background: var(--rosa);
+  border: 2px solid var(--rosa);
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: var(--rosa-forte);
+  border-color: var(--rosa-forte);
+}
+
+.btn-outline-danger {
+  color: var(--rosa-forte);
+  border: 2px solid var(--rosa);
+  border-radius: 0 20px 20px 0;
+}
+
+.btn-outline-danger:hover {
+  background: var(--rosa-claro);
+  color: var(--rosa-forte);
+  border-color: var(--rosa);
+}
+
+.list-group-item {
+  cursor: pointer;
+  background: #fff;
+  color: var(--texto);
+  border: 2px solid var(--rosa-claro);
+  border-radius: 16px !important;
+  margin-bottom: 8px;
+  transition: all 0.2s;
+}
+
+.list-group-item:hover {
+  background: var(--rosa-claro);
+  transform: translateY(-2px);
+}
+
+/* classe aplicada pelo classList.toggle() */
+.riscar {
+  text-decoration: line-through;
+  color: #d7aebd;
+  background: #fff5f8;
+}
+
+.btn-close {
+  margin-left: auto;
+  filter: sepia(1) saturate(6) hue-rotate(305deg);
+}
+
+.btn-close:hover {
+  transform: scale(1.25) rotate(90deg);
+}
